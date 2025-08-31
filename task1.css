@@ -1,0 +1,44 @@
+/* Base styles (Mobile-first approach) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.content-box {
+    padding: 20px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+/* -------------------- */
+/* --- Mobile Styles --- */
+/* -------------------- */
+/* These styles apply to devices up to 767px wide. */
+/* The mobile-first base styles already cover this range, so this is for explicit mobile overrides. */
+.content-box {
+    background-color: #ff9999; /* Light red */
+}
+
+/* -------------------- */
+/* --- Tablet Styles --- */
+/* -------------------- */
+/* Styles for screen widths between 768px and 1023px. */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .content-box {
+        background-color: #99ff99; /* Light green */
+    }
+}
+
+/* -------------------- */
+/* --- Desktop Styles --- */
+/* -------------------- */
+/* Styles for screen widths 1024px and wider. */
+@media screen and (min-width: 1024px) {
+    .content-box {
+        background-color: #9999ff; /* Light blue */
+        width: 80%;
+        margin: 20px auto;
+    }
+}
